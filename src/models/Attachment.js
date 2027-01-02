@@ -1,15 +1,37 @@
 // Owner: Joudy
-const { Schema, model } = require('mongoose');
-const { STAGES } = require('../utils/constants');
+const mongoose = require('mongoose');
 
-const ref = (to, extra = {}) => ({ type: Schema.Types.ObjectId, ref: to, required: true, ...extra });
+const attachmentSchema = new mongoose.Schema(
+  {
+    requestId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'ServiceRequest',
+      required: true,
+    },
+    uploadedBy: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
+      required: true,
+    },
+    url: {
+      type: String,
+      required: true,
+      trim: true,
+    },
+    cloudinaryPublicId: {
+      type: String,
+      required: true,
+      trim: true,
+    },
+    stage: {
+      type: String,
+      enum: ['problem', 'before', 'after'],
+      required: true,
+    },
+  },
+  {
+    timestamps: { createdAt: true, updatedAt: false },
+  }
+);
 
-const schema = new Schema({
-  requestId: ref('ServiceRequest'),
-  uploadedBy: ref('User'),
-  url: { type: String, required: true },
-  cloudinaryPublicId: { type: String, required: true },
-  stage: { type: String, enum: STAGES, required: true },
-}, { timestamps: { createdAt: true, updatedAt: false } });
-
-module.exports = model('Attachment', schema);
+module.exports = mongoose.model('Attachment', attachmentSchema);
