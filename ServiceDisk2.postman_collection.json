@@ -1,0 +1,251 @@
+{
+  "info": {
+    "_postman_id": "c8c7696f-3b6e-4744-9544-6c7359736796",
+    "name": "ServiceDisk2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "61158074",
+    "_collection_link": "https://go.postman.co/collection/61158074-c8c7696f-3b6e-4744-9544-6c7359736796?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Attackments",
+      "item": [
+        {
+          "name": "http://localhost:3000/api/requests/6776c1a2b3c4d5e6f7a8b9c0/images",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/requests/6776c1a2b3c4d5e6f7a8b9c0/images",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "requests",
+                "6776c1a2b3c4d5e6f7a8b9c0",
+                "images"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "post fail format",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "images",
+                  "type": "file",
+                  "src": []
+                },
+                {
+                  "key": "stage",
+                  "value": "",
+                  "type": "text"
+                },
+                {
+                  "key": "uploadedBy",
+                  "value": "",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/requests/6b38e3cf15a9aa3b1f6dc141/images",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "requests",
+                "6b38e3cf15a9aa3b1f6dc141",
+                "images"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete req",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/requests/images/6b38e8cd15a9aa3b1f6dc145",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "requests",
+                "images",
+                "6b38e8cd15a9aa3b1f6dc145"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "post req",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "images",
+                  "type": "file",
+                  "src": [
+                    "/C:/Users/ROMEL CENTER/Downloads/Telegram Desktop/test.png"
+                  ]
+                },
+                {
+                  "key": "stage",
+                  "value": "",
+                  "type": "text"
+                },
+                {
+                  "key": "uploadedBy",
+                  "value": "6b38e34415a9aa3b1f6dc13d",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/requests/6776c1a2b3c4d5e6f7a8b9d1/images",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "requests",
+                "6776c1a2b3c4d5e6f7a8b9d1",
+                "images"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "post fail large file",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "images",
+                  "type": "file",
+                  "src": [
+                    "/C:/Users/ROMEL CENTER/Downloads/Telegram Desktop/large.png"
+                  ]
+                },
+                {
+                  "key": "stage",
+                  "value": "",
+                  "type": "text"
+                },
+                {
+                  "key": "uploadedBy",
+                  "value": "6776c1a2b3c4d5e6f7a8b9c0",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/requests/6776c1a2b3c4d5e6f7a8b9c0/images",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "requests",
+                "6776c1a2b3c4d5e6f7a8b9c0",
+                "images"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "get req",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/requests/6776c1a2b3c4d5e6f7a8b9d2/images",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "requests",
+            "6776c1a2b3c4d5e6f7a8b9d2",
+            "images"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post missed key",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "images",
+              "type": "file",
+              "src": [
+                "/C:/Users/ROMEL CENTER/Downloads/Telegram Desktop/test.png"
+              ]
+            },
+            {
+              "key": "stage",
+              "value": "",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/requests/6776c1a2b3c4d5e6f7a8b9d2/images",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "requests",
+            "6776c1a2b3c4d5e6f7a8b9d2",
+            "images"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
